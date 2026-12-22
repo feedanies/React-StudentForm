@@ -5,7 +5,6 @@ import './App.css'
 
 export default function App() {
 
-  // formdakı məlumatlar
   const [student, setStudent] = useState({
     name: "",
     surname: "",
@@ -15,7 +14,6 @@ export default function App() {
     about: ""
   });
 
-  // submit olunandan sonra sağda göstərilən məlumatlar
   const [submittedStudent, setSubmittedStudent] = useState(null);
 
   const handleNameChange = (e) => {
